@@ -1,0 +1,26 @@
+name: Unpack site archive
+on:
+  push:
+    branches: [main]
+    paths: ['essentialadditives-site.zip', '.github/workflows/unpack-site.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack archive to repo root
+        run: |
+          if [ ! -f essentialadditives-site.zip ]; then echo "No archive"; exit 0; fi
+          unzip -o -q essentialadditives-site.zip -d /tmp/site
+          SRC=/tmp/site/essentialadditives-site
+          [ -d "$SRC" ] || SRC=/tmp/site
+          cp -a "$SRC"/. .
+          git rm -q essentialadditives-site.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Unpack site files to root"
+          git push
