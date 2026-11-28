@@ -18,6 +18,8 @@ jobs:
           SRC=/tmp/site/essentialadditives-site
           [ -d "$SRC" ] || SRC=/tmp/site
           cp -a "$SRC"/. .
+          # Strip the unused Webador Mapbox token so push protection accepts the commit
+          grep -rlE '[ps]k\.eyJ[A-Za-z0-9._-]+' assets | xargs -r sed -i -E 's/[ps]k\.eyJ[A-Za-z0-9._-]+//g'
           git rm -q essentialadditives-site.zip
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
