@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkjouwweb=self.webpackChunkjouwweb||[]).push([[405],{1405:function(e,t,n){n.r(t),n.d(t,{default:function(){return r}});var o=n(2891);class r extends o.xI{abortController=null;connect(){this.abortController=new AbortController;const{signal:e}=this.abortController;this.element.addEventListener("change",(e=>{window.queueMicrotask((()=>{e.defaultPrevented||this.element.requestSubmit()}))}),{signal:e})}disconnect(){this.abortController?.abort()}}}}]);
+//# sourceMappingURL=405.95d99161d0b668fa0972.js.map

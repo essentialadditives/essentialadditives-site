@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkjouwweb=self.webpackChunkjouwweb||[]).push([[799],{6799:function(e,t,s){s.r(t),s.d(t,{default:function(){return n}});var a=s(2891);class n extends a.xI{static values=(()=>({storageKey:String}))();connect(){try{if(window.localStorage.getItem(this.storageKeyValue))return}catch{}this.element.classList.remove("hidden")}dismiss(){this.element.remove();try{window.localStorage.setItem(this.storageKeyValue,"1")}catch{}}}}}]);
+//# sourceMappingURL=799.3e1bf523c5d13f1abd40.js.map

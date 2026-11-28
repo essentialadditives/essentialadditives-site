@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkjouwweb=self.webpackChunkjouwweb||[]).push([[860],{5816:function(n,e,u){u.d(e,{initSlider:function(){return t}});var i=u(1001),r=u.n(i);u(2068);function t(n,e){return r()(n).bxSlider(e)}}}]);
+//# sourceMappingURL=jquery.bxslider.6d36c8faef24a635ddff.js.map

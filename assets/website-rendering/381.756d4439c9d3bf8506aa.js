@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkjouwweb=self.webpackChunkjouwweb||[]).push([[381],{1381:function(e,t,n){n.r(t),n.d(t,{default:function(){return u}});var s=n(2891);class u extends s.xI{static values=(()=>({href:String}))();initialize(){this.element.addEventListener("click",(e=>{e.target.closest("a,button")||(e.preventDefault(),document.location=this.hrefValue)}))}}}}]);
+//# sourceMappingURL=381.756d4439c9d3bf8506aa.js.map
